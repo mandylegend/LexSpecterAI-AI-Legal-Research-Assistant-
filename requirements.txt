@@ -1,0 +1,9 @@
+streamlit
+langchain
+faiss-cpu
+sentence-transformers
+transformers
+torch
+pypdf
+nltk
+regex
